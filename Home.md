@@ -1,4 +1,4 @@
-java单例模式# 
+``java单例模式# 
 1, 恶汉模式：
 public class Singleton{
     private Singleton(){}
